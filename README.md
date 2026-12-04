@@ -4,7 +4,7 @@ Linear regression fitting in x86 assembly, using least squares, in x86 nasm.
 
 The model is a Simple Linear Regression:
 
-$ \hat{Y} = b_1 X $
+$ \hat{Y} = b_0 + b_1 X $
 
 # Building and Running (Linux)
 
